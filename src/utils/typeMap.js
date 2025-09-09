@@ -1,0 +1,20 @@
+export const typeMap = {
+  electric: 'Electrico',
+  fire: 'Fuego',
+  water: 'Agua',
+  grass: 'Hierba',
+  bug: 'Bicho',
+  poison: 'Veneno',
+  normal: 'Normal',
+  flying: 'Volador',
+  fighting: 'Lucha',
+  ground: 'Tierra',
+  rock: 'Roca',
+  ghost: 'Fantasma',
+  steel: 'Acero',
+  psychic: 'Psíquico',
+  ice: 'Hielo',
+  dragon: 'Dragón',
+  dark: 'Siniestro',
+  fairy: 'Hada'
+};
